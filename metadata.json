@@ -1,0 +1,5 @@
+{
+  "name": "PromptCraft AI",
+  "description": "Generate narratives, image prompts, and scene prompts from a single idea using Gemini AI.",
+  "requestFramePermissions": []
+}
